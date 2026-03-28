@@ -1,15 +1,6 @@
 ﻿# Export-As-Markdown
 
-*Generated 28 Mar 2026, 15:56*
-
-## Summary
-
-| Property | Value |
-|----------|-------|
-| Steps | 3 |
-| Started | 28 Mar 2026, 15:48:31 |
-| Finished | 15:49:10 |
-| Duration | 38s |
+*Generated 28 Mar 2026, 16:01*
 
 ## Steps
 
